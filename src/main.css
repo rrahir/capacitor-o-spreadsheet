@@ -1,0 +1,43 @@
+:root {
+  font-size: 12px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Ubuntu,
+    "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+    "Noto Color Emoji" !important;
+  height: 100dvh !important;
+  width: 100dvw !important;
+  background-color: rgb(83, 124, 128) !important;
+  /** probably should be counted in the height calculation */
+  --safe-top: 15px;
+  padding-top: var(--safe-top, 0px);
+  padding-bottom: var(--safe-bottom, 0px);
+}
+
+.o-spreadsheet .o-test-notification {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  border: 1px solid var(--os-gray-300);
+  border-left-width: 5px;
+  border-left-style: solid;
+  z-index: 10000;
+  max-width: 400px;
+
+  &.info {
+    border-left-color: var(--bs-info);
+  }
+
+  &.warning {
+    border-left-color: var(--bs-warning);
+  }
+
+  &.danger {
+    border-left-color: var(--bs-danger);
+  }
+
+  &.success {
+    border-left-color: var(--bs-success);
+  }
+}
